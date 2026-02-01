@@ -1,0 +1,9 @@
+.idea/
+.venv/
+kivy_venv/
+__pycache__/
+*.pyc
+.DS_Store
+custom_qr_code.png
+build/
+dist/
