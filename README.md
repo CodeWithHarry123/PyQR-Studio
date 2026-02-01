@@ -1,0 +1,2 @@
+# PyQR-Studio
+PyQR-Studio
